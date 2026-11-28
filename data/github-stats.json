@@ -1,9 +1,9 @@
 {
-  "last_updated": "2026-11-28T12:15:23.445269+00:00",
+  "last_updated": "2026-11-28T18:13:11.177587+00:00",
   "totals": {
-    "total_stars": 1556,
-    "total_forks": 113,
-    "total_watchers": 1556,
+    "total_stars": 1555,
+    "total_forks": 114,
+    "total_watchers": 1555,
     "total_open_issues": 39
   },
   "repositories": {
@@ -89,7 +89,7 @@
     },
     "chase-roohms/dumpsterr": {
       "stars": 32,
-      "forks": 0,
+      "forks": 1,
       "watchers": 32,
       "open_issues": 1,
       "description": "Safely empties your Plex trash, verifying file availability before doing so. Prevents unintentional deletion of movies and shows when drives are disconnected.",
@@ -288,9 +288,9 @@
       "last_updated": "2026-03-17T22:14:29Z"
     },
     "transmute-app/transmute": {
-      "stars": 1486,
+      "stars": 1485,
       "forks": 107,
-      "watchers": 1486,
+      "watchers": 1485,
       "open_issues": 18,
       "description": "Self hosted file converter and compression tool for images, video, audio, json, excel and more. Supports over 3,000 conversions!",
       "last_updated": "2026-11-24T15:46:27Z"
@@ -313,7 +313,7 @@
     }
   },
   "container_totals": {
-    "total_downloads": 1385606,
+    "total_downloads": 1387334,
     "total_containers": 2
   },
   "containers": {
@@ -326,7 +326,7 @@
       "url": "https://github.com/users/chase-roohms/packages/container/package/legendkeeper-mcp"
     },
     "transmute-app/transmute": {
-      "download_count": 1384746,
+      "download_count": 1386474,
       "description": "Self hosted file converter and compression tool for images, video, audio, json, excel and more. Supports over 3,000 conversions!",
       "last_updated": "2026-11-14T15:36:26Z",
       "version_count": 1282,
