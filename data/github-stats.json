@@ -1,10 +1,10 @@
 {
-  "last_updated": "2026-12-03T12:22:04.409799+00:00",
+  "last_updated": "2026-12-03T18:16:43.220033+00:00",
   "totals": {
     "total_stars": 1565,
     "total_forks": 115,
     "total_watchers": 1565,
-    "total_open_issues": 34
+    "total_open_issues": 35
   },
   "repositories": {
     "chase-roohms/awesome-homelab": {
@@ -291,7 +291,7 @@
       "stars": 1495,
       "forks": 109,
       "watchers": 1495,
-      "open_issues": 11,
+      "open_issues": 12,
       "description": "Self hosted file converter and compression tool for images, video, audio, json, excel and more. Supports over 3,000 conversions!",
       "last_updated": "2026-12-01T06:08:41Z"
     },
@@ -313,7 +313,7 @@
     }
   },
   "container_totals": {
-    "total_downloads": 1426092,
+    "total_downloads": 1428046,
     "total_containers": 2
   },
   "containers": {
@@ -326,7 +326,7 @@
       "url": "https://github.com/users/chase-roohms/packages/container/package/legendkeeper-mcp"
     },
     "transmute-app/transmute": {
-      "download_count": 1425150,
+      "download_count": 1427104,
       "description": "Self hosted file converter and compression tool for images, video, audio, json, excel and more. Supports over 3,000 conversions!",
       "last_updated": "2026-12-01T06:15:33Z",
       "version_count": 1297,
