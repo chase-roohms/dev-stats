@@ -1,10 +1,10 @@
 {
-  "last_updated": "2026-12-02T18:19:39.522741+00:00",
+  "last_updated": "2026-12-03T00:40:09.894369+00:00",
   "property_id": "516541379",
   "blog_path_prefix": "/blog/",
   "totals": {
     "total_blog_posts": 17,
-    "total_page_views": 1680
+    "total_page_views": 1682
   },
   "blog_posts": {
     "/blog/i-gave-ai-control-of-my-house/": {
@@ -26,7 +26,7 @@
       "page_views": 161
     },
     "/blog/benefits-of-dockerization/": {
-      "page_views": 135
+      "page_views": 136
     },
     "/blog/criteria-for-automation/": {
       "page_views": 111
@@ -35,7 +35,7 @@
       "page_views": 106
     },
     "/blog/static-site-dynamic-data/": {
-      "page_views": 98
+      "page_views": 99
     },
     "/blog/ai-adoption-product-problem/": {
       "page_views": 77
