@@ -1,10 +1,10 @@
 {
-  "last_updated": "2026-12-03T06:26:45.428292+00:00",
+  "last_updated": "2026-12-03T12:21:52.131142+00:00",
   "property_id": "516541379",
   "blog_path_prefix": "/blog/",
   "totals": {
     "total_blog_posts": 17,
-    "total_page_views": 1683
+    "total_page_views": 1684
   },
   "blog_posts": {
     "/blog/i-gave-ai-control-of-my-house/": {
@@ -23,7 +23,7 @@
       "page_views": 162
     },
     "/blog/script-or-agent/": {
-      "page_views": 161
+      "page_views": 162
     },
     "/blog/benefits-of-dockerization/": {
       "page_views": 136
