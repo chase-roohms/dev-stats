@@ -1,10 +1,10 @@
 {
-  "last_updated": "2026-12-05T00:29:08.603630+00:00",
+  "last_updated": "2026-12-05T06:17:41.694650+00:00",
   "property_id": "516541379",
   "blog_path_prefix": "/blog/",
   "totals": {
     "total_blog_posts": 18,
-    "total_page_views": 1695
+    "total_page_views": 1698
   },
   "blog_posts": {
     "/blog/i-gave-ai-control-of-my-house/": {
@@ -41,13 +41,13 @@
       "page_views": 77
     },
     "/blog/home-lab-setup/": {
-      "page_views": 71
+      "page_views": 72
     },
     "/blog/communicationg-with-executives/": {
       "page_views": 24
     },
     "/blog/amdahls-law-and-the-ten-day-bug-fix/": {
-      "page_views": 10
+      "page_views": 12
     },
     "/blog/home-lab-setup/\"/": {
       "page_views": 4
