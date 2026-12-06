@@ -1,10 +1,10 @@
 {
-  "last_updated": "2026-12-05T12:15:01.829758+00:00",
+  "last_updated": "2026-12-06T00:31:59.811889+00:00",
   "property_id": "516541379",
   "blog_path_prefix": "/blog/",
   "totals": {
     "total_blog_posts": 18,
-    "total_page_views": 1706
+    "total_page_views": 1715
   },
   "blog_posts": {
     "/blog/i-gave-ai-control-of-my-house/": {
@@ -28,11 +28,11 @@
     "/blog/benefits-of-dockerization/": {
       "page_views": 136
     },
+    "/blog/building-transmute/": {
+      "page_views": 115
+    },
     "/blog/criteria-for-automation/": {
       "page_views": 112
-    },
-    "/blog/building-transmute/": {
-      "page_views": 108
     },
     "/blog/static-site-dynamic-data/": {
       "page_views": 100
@@ -47,7 +47,7 @@
       "page_views": 24
     },
     "/blog/amdahls-law-and-the-ten-day-bug-fix/": {
-      "page_views": 16
+      "page_views": 18
     },
     "/blog/home-lab-setup/\"/": {
       "page_views": 4
