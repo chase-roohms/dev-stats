@@ -1,10 +1,10 @@
 {
-  "last_updated": "2026-12-08T00:28:41.174946+00:00",
+  "last_updated": "2026-12-08T06:19:19.155574+00:00",
   "totals": {
     "total_stars": 1568,
     "total_forks": 117,
     "total_watchers": 1568,
-    "total_open_issues": 38
+    "total_open_issues": 35
   },
   "repositories": {
     "chase-roohms/awesome-homelab": {
@@ -125,7 +125,7 @@
       "watchers": 1,
       "open_issues": 1,
       "description": "Collection of configuration files for use in Kometa, manages metadata, playlists, collections, etc. for a Plex instance",
-      "last_updated": "2026-12-08T00:25:11Z"
+      "last_updated": "2026-12-08T06:02:33Z"
     },
     "chase-roohms/legendkeeper-mcp": {
       "stars": 3,
@@ -291,9 +291,9 @@
       "stars": 1498,
       "forks": 111,
       "watchers": 1498,
-      "open_issues": 15,
+      "open_issues": 12,
       "description": "Self hosted file converter and compression tool for images, video, audio, json, excel and more. Supports over 3,000 conversions!",
-      "last_updated": "2026-12-06T21:59:26Z"
+      "last_updated": "2026-12-08T04:28:37Z"
     },
     "transmute-app/transmute-app.github.io": {
       "stars": 5,
@@ -301,7 +301,7 @@
       "watchers": 5,
       "open_issues": 9,
       "description": "Documentation / promotional website for the Transmute project",
-      "last_updated": "2026-12-01T08:12:43Z"
+      "last_updated": "2026-12-08T04:29:01Z"
     },
     "transmute-app/unraid-template": {
       "stars": 1,
@@ -313,7 +313,7 @@
     }
   },
   "container_totals": {
-    "total_downloads": 1466744,
+    "total_downloads": 1468955,
     "total_containers": 2
   },
   "containers": {
@@ -326,10 +326,10 @@
       "url": "https://github.com/users/chase-roohms/packages/container/package/legendkeeper-mcp"
     },
     "transmute-app/transmute": {
-      "download_count": 1465732,
+      "download_count": 1467943,
       "description": "Self hosted file converter and compression tool for images, video, audio, json, excel and more. Supports over 3,000 conversions!",
-      "last_updated": "2026-12-06T22:05:52Z",
-      "version_count": 1306,
+      "last_updated": "2026-12-08T04:36:40Z",
+      "version_count": 1311,
       "visibility": "public",
       "url": "https://github.com/orgs/transmute-app/packages/container/package/transmute"
     }
