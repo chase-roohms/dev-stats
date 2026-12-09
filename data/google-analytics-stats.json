@@ -1,10 +1,10 @@
 {
-  "last_updated": "2026-12-07T18:13:53.238533+00:00",
+  "last_updated": "2026-12-09T00:28:59.904401+00:00",
   "property_id": "516541379",
   "blog_path_prefix": "/blog/",
   "totals": {
     "total_blog_posts": 18,
-    "total_page_views": 1729
+    "total_page_views": 1735
   },
   "blog_posts": {
     "/blog/i-gave-ai-control-of-my-house/": {
@@ -13,6 +13,9 @@
     "/blog/transmute-pikapods/": {
       "page_views": 188
     },
+    "/blog/script-or-agent/": {
+      "page_views": 166
+    },
     "/blog/anatomy-of-a-reusable-gha/": {
       "page_views": 165
     },
@@ -20,9 +23,6 @@
       "page_views": 165
     },
     "/blog/road-to-five-hundred-stars/": {
-      "page_views": 164
-    },
-    "/blog/script-or-agent/": {
       "page_views": 164
     },
     "/blog/benefits-of-dockerization/": {
@@ -43,11 +43,11 @@
     "/blog/home-lab-setup/": {
       "page_views": 72
     },
+    "/blog/amdahls-law-and-the-ten-day-bug-fix/": {
+      "page_views": 27
+    },
     "/blog/communicationg-with-executives/": {
       "page_views": 24
-    },
-    "/blog/amdahls-law-and-the-ten-day-bug-fix/": {
-      "page_views": 23
     },
     "/blog/home-lab-setup/\"/": {
       "page_views": 4
