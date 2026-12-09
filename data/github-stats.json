@@ -1,9 +1,9 @@
 {
-  "last_updated": "2026-12-09T12:19:47.456637+00:00",
+  "last_updated": "2026-12-09T18:14:37.693495+00:00",
   "totals": {
-    "total_stars": 1566,
+    "total_stars": 1568,
     "total_forks": 117,
-    "total_watchers": 1566,
+    "total_watchers": 1568,
     "total_open_issues": 35
   },
   "repositories": {
@@ -288,9 +288,9 @@
       "last_updated": "2026-03-17T22:14:29Z"
     },
     "transmute-app/transmute": {
-      "stars": 1496,
+      "stars": 1498,
       "forks": 111,
-      "watchers": 1496,
+      "watchers": 1498,
       "open_issues": 12,
       "description": "Self hosted file converter and compression tool for images, video, audio, json, excel and more. Supports over 3,000 conversions!",
       "last_updated": "2026-12-08T04:28:37Z"
@@ -313,7 +313,7 @@
     }
   },
   "container_totals": {
-    "total_downloads": 1479977,
+    "total_downloads": 1481938,
     "total_containers": 2
   },
   "containers": {
@@ -326,7 +326,7 @@
       "url": "https://github.com/users/chase-roohms/packages/container/package/legendkeeper-mcp"
     },
     "transmute-app/transmute": {
-      "download_count": 1478928,
+      "download_count": 1480889,
       "description": "Self hosted file converter and compression tool for images, video, audio, json, excel and more. Supports over 3,000 conversions!",
       "last_updated": "2026-12-08T04:36:40Z",
       "version_count": 1311,
