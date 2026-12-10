@@ -1,10 +1,10 @@
 {
-  "last_updated": "2026-12-10T00:33:22.546088+00:00",
+  "last_updated": "2026-12-10T06:23:27.718031+00:00",
   "totals": {
     "total_stars": 1569,
     "total_forks": 117,
     "total_watchers": 1569,
-    "total_open_issues": 35
+    "total_open_issues": 24
   },
   "repositories": {
     "chase-roohms/awesome-homelab": {
@@ -123,9 +123,9 @@
       "stars": 1,
       "forks": 0,
       "watchers": 1,
-      "open_issues": 1,
+      "open_issues": 0,
       "description": "Collection of configuration files for use in Kometa, manages metadata, playlists, collections, etc. for a Plex instance",
-      "last_updated": "2026-12-10T00:04:26Z"
+      "last_updated": "2026-12-10T05:33:53Z"
     },
     "chase-roohms/legendkeeper-mcp": {
       "stars": 3,
@@ -277,7 +277,7 @@
       "watchers": 0,
       "open_issues": 0,
       "description": "Automated repository storing the current OpenAPI specs for Transmute",
-      "last_updated": "2026-12-06T22:01:00Z"
+      "last_updated": "2026-12-10T05:38:03Z"
     },
     "transmute-app/samples-examples": {
       "stars": 1,
@@ -291,17 +291,17 @@
       "stars": 1499,
       "forks": 111,
       "watchers": 1499,
-      "open_issues": 12,
+      "open_issues": 8,
       "description": "Self hosted file converter and compression tool for images, video, audio, json, excel and more. Supports over 3,000 conversions!",
-      "last_updated": "2026-12-08T04:28:37Z"
+      "last_updated": "2026-12-10T05:42:59Z"
     },
     "transmute-app/transmute-app.github.io": {
       "stars": 5,
       "forks": 5,
       "watchers": 5,
-      "open_issues": 9,
+      "open_issues": 3,
       "description": "Documentation / promotional website for the Transmute project",
-      "last_updated": "2026-12-08T04:29:01Z"
+      "last_updated": "2026-12-10T05:53:41Z"
     },
     "transmute-app/unraid-template": {
       "stars": 1,
@@ -313,12 +313,12 @@
     }
   },
   "container_totals": {
-    "total_downloads": 1484361,
+    "total_downloads": 1487726,
     "total_containers": 2
   },
   "containers": {
     "chase-roohms/legendkeeper-mcp": {
-      "download_count": 1051,
+      "download_count": 1070,
       "description": "Unofficial MCP server for LegendKeeper. Lets Claude, Copilot, Cursor and other AI assistants read and build your TTRPG worlds: wiki pages as Markdown, infoboxes, map pins, timelines, tags and images. Python, Docker, stdio + HTTP.",
       "last_updated": "2026-10-17T04:06:32Z",
       "version_count": 15,
@@ -326,10 +326,10 @@
       "url": "https://github.com/users/chase-roohms/packages/container/package/legendkeeper-mcp"
     },
     "transmute-app/transmute": {
-      "download_count": 1483310,
+      "download_count": 1486656,
       "description": "Self hosted file converter and compression tool for images, video, audio, json, excel and more. Supports over 3,000 conversions!",
-      "last_updated": "2026-12-08T04:36:40Z",
-      "version_count": 1311,
+      "last_updated": "2026-12-10T05:49:57Z",
+      "version_count": 1332,
       "visibility": "public",
       "url": "https://github.com/orgs/transmute-app/packages/container/package/transmute"
     }
