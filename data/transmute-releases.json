@@ -1,0 +1,22 @@
+[
+  {
+    "date": "2026-03-07",
+    "event": "Release v0.0.1",
+    "link": "https://github.com/transmute-app/transmute/releases/tag/v0.0.1"
+  },
+  {
+    "date": "2026-05-01",
+    "event": "Release v1.0.0",
+    "link": "https://github.com/transmute-app/transmute/releases/tag/v1.0.0"
+  },
+  {
+    "date": "2026-06-30",
+    "event": "Release v2.0.0",
+    "link": "https://github.com/transmute-app/transmute/releases/tag/v2.0.0"
+  },
+  {
+    "date": "2026-09-29",
+    "event": "Release v2.1.0",
+    "link": "https://github.com/transmute-app/transmute/releases/tag/v2.1.0"
+  }
+]

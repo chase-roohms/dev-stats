@@ -23,7 +23,7 @@ DEFAULT_OUTPUT_PATH = "data/transmute-app-transmute-history.csv"
 DEFAULT_SKIPPED_OUTPUT_PATH = "data/transmute-app-transmute-history-skipped.json"
 DEFAULT_API_BASE_URL = "https://api.github.com"
 DEFAULT_RAW_BASE_URL = "https://raw.githubusercontent.com"
-CSV_FIELDNAMES = ["sha", "datetime", "star_count", "watcher_count", "fork_count", "issue_count"]
+CSV_FIELDNAMES = ["sha", "datetime", "star_count", "watcher_count", "fork_count", "issue_count", "ghcr_pull_count"]
 
 
 @dataclass(frozen=True)
@@ -157,6 +157,7 @@ def extract_history_row(json_path: Path, commit: FileCommit, target_repository: 
         "watcher_count": repository_stats.get("watchers", 0),
         "fork_count": repository_stats.get("forks", 0),
         "issue_count": repository_stats.get("open_issues", 0),
+        "ghcr_pull_count": payload.get("containers", {}).get(target_repository, {}).get("download_count", 0),
     }
 
 
@@ -166,6 +167,9 @@ def load_existing_rows(output_path: Path) -> dict[str, dict[str, int | str]]:
 
     with output_path.open("r", encoding="utf-8", newline="") as handle:
         reader = csv.DictReader(handle)
+        if not reader.fieldnames or "ghcr_pull_count" not in reader.fieldnames:
+            return {}
+
         rows_by_sha: dict[str, dict[str, int | str]] = {}
         for row in reader:
             sha = row.get("sha")
@@ -179,6 +183,7 @@ def load_existing_rows(output_path: Path) -> dict[str, dict[str, int | str]]:
                 "watcher_count": int(row["watcher_count"]),
                 "fork_count": int(row["fork_count"]),
                 "issue_count": int(row["issue_count"]),
+                "ghcr_pull_count": int(row["ghcr_pull_count"]),
             }
 
     return rows_by_sha

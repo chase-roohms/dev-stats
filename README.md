@@ -134,7 +134,7 @@ python3 fetch-github-stats.py
 
 ### GitHub Stats History Export
 
-Downloads every committed version of `data/github-stats.json` from the GitHub raw CDN into a temporary directory, then exports a CSV history for one repository.
+Downloads every committed version of `data/github-stats.json` from the GitHub raw CDN into a temporary directory, then exports a CSV history for one repository, including its GHCR pull count when available.
 
 ```bash
 python3 src/export-github-stats-history.py \
@@ -148,7 +148,9 @@ Optional flags:
 
 ### GitHub Stats History Charts
 
-Reads the exported CSV and writes four PNG charts: one each for stars, forks, and open issues, plus one combined chart.
+Reads the exported CSV and writes five PNG charts: one each for stars, forks, open issues, and GHCR pulls, plus one combined chart of all four metrics. On the combined chart, GHCR pulls use their own y-axis because their scale can dwarf the other metrics.
+
+The stars chart uses dated events from `data/transmute-dates.json`; the GHCR pulls chart uses release annotations from `data/transmute-releases.json`.
 
 ```bash
 python3 src/plot-github-stats-history.py \

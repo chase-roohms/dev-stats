@@ -16,11 +16,12 @@ matplotlib.use("Agg")
 
 import matplotlib.dates as mdates
 import matplotlib.pyplot as plt
-from matplotlib.ticker import MaxNLocator
+from matplotlib.ticker import FuncFormatter, MaxNLocator
 
 
 DEFAULT_INPUT_PATH = "data/transmute-app-transmute-history.csv"
 DEFAULT_EVENTS_PATH = "data/transmute-dates.json"
+DEFAULT_RELEASES_PATH = "data/transmute-releases.json"
 DEFAULT_OUTPUT_DIR = "images/transmute-app-transmute-history"
 DEFAULT_REGRESSION_DAYS = 10.0
 
@@ -28,6 +29,7 @@ METRICS = [
     ("star_count", "Stars", "#0f766e"),
     ("fork_count", "Forks", "#d97706"),
     ("issue_count", "Open Issues", "#7c3aed"),
+    ("ghcr_pull_count", "GHCR Pulls", "#2563eb"),
 ]
 
 
@@ -38,6 +40,7 @@ class HistoryPoint:
     watcher_count: int
     fork_count: int
     issue_count: int
+    ghcr_pull_count: int | None
 
 
 @dataclass(frozen=True)
@@ -60,6 +63,11 @@ def build_parser() -> argparse.ArgumentParser:
         "--events",
         default=DEFAULT_EVENTS_PATH,
         help="Path to a JSON file containing dated events to annotate on the stars chart",
+    )
+    parser.add_argument(
+        "--releases",
+        default=DEFAULT_RELEASES_PATH,
+        help="Path to a JSON file containing dated releases to annotate on the GHCR pulls chart",
     )
     parser.add_argument("--output-dir", default=DEFAULT_OUTPUT_DIR, help="Directory where PNG charts will be written")
     parser.add_argument(
@@ -92,6 +100,7 @@ def load_history(csv_path: Path) -> list[HistoryPoint]:
     with csv_path.open("r", encoding="utf-8", newline="") as handle:
         reader = csv.DictReader(handle)
         for row in reader:
+            pulls = row.get("ghcr_pull_count")
             points.append(
                 HistoryPoint(
                     timestamp=datetime.fromisoformat(row["datetime"]),
@@ -99,12 +108,29 @@ def load_history(csv_path: Path) -> list[HistoryPoint]:
                     watcher_count=int(row["watcher_count"]),
                     fork_count=int(row["fork_count"]),
                     issue_count=int(row["issue_count"]),
+                    ghcr_pull_count=int(pulls) if pulls else None,
                 )
             )
     points.sort(key=lambda point: point.timestamp)
     if not points:
         raise ValueError(f"No rows found in {csv_path}")
     return points
+
+
+def ghcr_observations(points: list[HistoryPoint]) -> list[HistoryPoint]:
+    observations = []
+    seen_pulls = False
+    for point in points:
+        count = point.ghcr_pull_count
+        if count is None:
+            continue
+        # Historical exports use zero for missing samples. Once pulls have
+        # started, connect the surrounding observations across those outages.
+        if count == 0 and seen_pulls:
+            continue
+        observations.append(point)
+        seen_pulls = count > 0
+    return observations
 
 
 def load_event_markers(events_path: Path) -> list[EventMarker]:
@@ -211,6 +237,8 @@ def save_single_metric_chart(
     regression_days: float,
 ) -> None:
     figure, axis = plt.subplots(figsize=(13, 7), constrained_layout=True)
+    if metric_key == "ghcr_pull_count":
+        points = ghcr_observations(points)
     timestamps = [point.timestamp for point in points]
     values = [getattr(point, metric_key) for point in points]
     regression_line = None
@@ -248,7 +276,7 @@ def save_single_metric_chart(
     configure_time_axis(axis)
     axis.legend(loc="upper left")
 
-    if metric_key == "star_count":
+    if event_markers and values:
         annotate_event_markers(axis, event_markers, values)
 
     figure.savefig(output_path, dpi=180)
@@ -295,12 +323,32 @@ def save_combined_chart(points: list[HistoryPoint], output_path: Path, title_pre
         handles.append(line)
         labels.append(metric_label)
 
-    primary_axis.set_title(f"{title_prefix} Combined GitHub Metrics History")
+    # Pulls are orders of magnitude larger than the other metrics, so they get their own offset axis.
+    pulls_axis = primary_axis.twinx()
+    pulls_axis.spines["right"].set_position(("axes", 1.08))
+    pulls_color = "#2563eb"
+    pulls = ghcr_observations(points)
+    line, = pulls_axis.plot(
+        [point.timestamp for point in pulls],
+        [point.ghcr_pull_count for point in pulls],
+        label="GHCR Pulls",
+        color=pulls_color,
+        linewidth=2.1,
+        linestyle="-.",
+    )
+    handles.append(line)
+    labels.append("GHCR Pulls")
+
+    primary_axis.set_title(f"{title_prefix} Combined Metrics History")
     primary_axis.set_xlabel("Date")
     primary_axis.set_ylabel("Stars")
     secondary_axis.set_ylabel("Forks and Open Issues")
+    pulls_axis.set_ylabel("GHCR Pulls", color=pulls_color)
+    pulls_axis.tick_params(axis="y", colors=pulls_color)
+    pulls_axis.yaxis.set_major_formatter(FuncFormatter(lambda value, _: f"{value:,.0f}"))
     primary_axis.yaxis.set_major_locator(MaxNLocator(integer=True))
     secondary_axis.yaxis.set_major_locator(MaxNLocator(integer=True))
+    pulls_axis.yaxis.set_major_locator(MaxNLocator(integer=True))
     primary_axis.grid(True, alpha=0.3)
     configure_time_axis(primary_axis)
     primary_axis.legend(handles, labels, loc="upper left")
@@ -314,14 +362,22 @@ def main() -> None:
     repo_root = get_repo_root()
     input_path = resolve_path(args.input, repo_root)
     events_path = resolve_path(args.events, repo_root)
+    releases_path = resolve_path(args.releases, repo_root)
     output_dir = resolve_path(args.output_dir, repo_root)
     output_dir.mkdir(parents=True, exist_ok=True)
 
     points = load_history(input_path)
     event_markers = load_event_markers(events_path)
+    release_markers = load_event_markers(releases_path)
 
     for metric_key, metric_label, color in METRICS:
-        file_name = metric_key.replace("_count", "") + "-history.png"
+        file_name = metric_key.replace("_count", "").replace("_", "-") + "-history.png"
+        if metric_key == "ghcr_pull_count":
+            markers = release_markers
+        elif metric_key == "star_count":
+            markers = event_markers
+        else:
+            markers = []
         save_single_metric_chart(
             points=points,
             metric_key=metric_key,
@@ -329,7 +385,7 @@ def main() -> None:
             color=color,
             output_path=output_dir / file_name,
             title_prefix=args.title_prefix,
-            event_markers=event_markers,
+            event_markers=markers,
             regression_days=args.regression_days,
         )
 
@@ -340,7 +396,7 @@ def main() -> None:
         regression_days=args.regression_days,
     )
 
-    print(f"Saved 4 charts to {output_dir}")
+    print(f"Saved {len(METRICS) + 1} charts to {output_dir}")
 
 
 if __name__ == "__main__":
