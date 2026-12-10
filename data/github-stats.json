@@ -1,9 +1,9 @@
 {
-  "last_updated": "2026-12-09T18:14:37.693495+00:00",
+  "last_updated": "2026-12-10T00:33:22.546088+00:00",
   "totals": {
-    "total_stars": 1568,
+    "total_stars": 1569,
     "total_forks": 117,
-    "total_watchers": 1568,
+    "total_watchers": 1569,
     "total_open_issues": 35
   },
   "repositories": {
@@ -125,7 +125,7 @@
       "watchers": 1,
       "open_issues": 1,
       "description": "Collection of configuration files for use in Kometa, manages metadata, playlists, collections, etc. for a Plex instance",
-      "last_updated": "2026-12-08T06:02:33Z"
+      "last_updated": "2026-12-10T00:04:26Z"
     },
     "chase-roohms/legendkeeper-mcp": {
       "stars": 3,
@@ -288,9 +288,9 @@
       "last_updated": "2026-03-17T22:14:29Z"
     },
     "transmute-app/transmute": {
-      "stars": 1498,
+      "stars": 1499,
       "forks": 111,
-      "watchers": 1498,
+      "watchers": 1499,
       "open_issues": 12,
       "description": "Self hosted file converter and compression tool for images, video, audio, json, excel and more. Supports over 3,000 conversions!",
       "last_updated": "2026-12-08T04:28:37Z"
@@ -313,12 +313,12 @@
     }
   },
   "container_totals": {
-    "total_downloads": 1481938,
+    "total_downloads": 1484361,
     "total_containers": 2
   },
   "containers": {
     "chase-roohms/legendkeeper-mcp": {
-      "download_count": 1049,
+      "download_count": 1051,
       "description": "Unofficial MCP server for LegendKeeper. Lets Claude, Copilot, Cursor and other AI assistants read and build your TTRPG worlds: wiki pages as Markdown, infoboxes, map pins, timelines, tags and images. Python, Docker, stdio + HTTP.",
       "last_updated": "2026-10-17T04:06:32Z",
       "version_count": 15,
@@ -326,7 +326,7 @@
       "url": "https://github.com/users/chase-roohms/packages/container/package/legendkeeper-mcp"
     },
     "transmute-app/transmute": {
-      "download_count": 1480889,
+      "download_count": 1483310,
       "description": "Self hosted file converter and compression tool for images, video, audio, json, excel and more. Supports over 3,000 conversions!",
       "last_updated": "2026-12-08T04:36:40Z",
       "version_count": 1311,
