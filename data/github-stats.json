@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-12T12:17:18.480606+00:00",
+  "last_updated": "2026-12-12T18:14:48.589423+00:00",
   "totals": {
     "total_stars": 1572,
-    "total_forks": 119,
+    "total_forks": 121,
     "total_watchers": 1572,
     "total_open_issues": 22
   },
@@ -30,6 +30,14 @@
       "open_issues": 0,
       "description": "A binary search tree implemented with an iterative add function, a recursive remove function, and a recursive remove function helper",
       "last_updated": "2023-04-24T23:01:28Z"
+    },
+    "chase-roohms/CasaOS-AppStore": {
+      "stars": 0,
+      "forks": 0,
+      "watchers": 0,
+      "open_issues": 0,
+      "description": "Manifest files for CasaOS Apps",
+      "last_updated": "2026-12-12T18:03:21Z"
     },
     "chase-roohms/chase-roohms": {
       "stars": 1,
@@ -277,7 +285,7 @@
       "watchers": 0,
       "open_issues": 0,
       "description": "Automated repository storing the current OpenAPI specs for Transmute",
-      "last_updated": "2026-12-12T05:04:00Z"
+      "last_updated": "2026-12-12T16:51:45Z"
     },
     "transmute-app/samples-examples": {
       "stars": 1,
@@ -289,11 +297,11 @@
     },
     "transmute-app/transmute": {
       "stars": 1502,
-      "forks": 113,
+      "forks": 115,
       "watchers": 1502,
       "open_issues": 9,
       "description": "Self hosted file converter and compression tool for images, video, audio, json, excel and more. Supports over 3,000 conversions!",
-      "last_updated": "2026-12-12T06:16:41Z"
+      "last_updated": "2026-12-12T17:29:46Z"
     },
     "transmute-app/transmute-app.github.io": {
       "stars": 5,
@@ -301,7 +309,7 @@
       "watchers": 5,
       "open_issues": 0,
       "description": "Documentation / promotional website for the Transmute project",
-      "last_updated": "2026-12-12T05:52:03Z"
+      "last_updated": "2026-12-12T18:08:26Z"
     },
     "transmute-app/unraid-template": {
       "stars": 1,
@@ -309,16 +317,16 @@
       "watchers": 1,
       "open_issues": 0,
       "description": "Template for the unraid community app store",
-      "last_updated": "2026-04-06T04:12:56Z"
+      "last_updated": "2026-12-12T17:53:06Z"
     }
   },
   "container_totals": {
-    "total_downloads": 1511265,
+    "total_downloads": 1513353,
     "total_containers": 2
   },
   "containers": {
     "chase-roohms/legendkeeper-mcp": {
-      "download_count": 1091,
+      "download_count": 1099,
       "description": "Unofficial MCP server for LegendKeeper. Lets Claude, Copilot, Cursor and other AI assistants read and build your TTRPG worlds: wiki pages as Markdown, infoboxes, map pins, timelines, tags and images. Python, Docker, stdio + HTTP.",
       "last_updated": "2026-10-17T04:06:32Z",
       "version_count": 15,
@@ -326,10 +334,10 @@
       "url": "https://github.com/users/chase-roohms/packages/container/package/legendkeeper-mcp"
     },
     "transmute-app/transmute": {
-      "download_count": 1510174,
+      "download_count": 1512254,
       "description": "Self hosted file converter and compression tool for images, video, audio, json, excel and more. Supports over 3,000 conversions!",
-      "last_updated": "2026-12-12T05:10:06Z",
-      "version_count": 1354,
+      "last_updated": "2026-12-12T17:36:53Z",
+      "version_count": 1360,
       "visibility": "public",
       "url": "https://github.com/orgs/transmute-app/packages/container/package/transmute"
     }
