@@ -1,9 +1,9 @@
 {
-  "last_updated": "2026-12-12T06:20:47.479100+00:00",
+  "last_updated": "2026-12-12T12:17:18.480606+00:00",
   "totals": {
-    "total_stars": 1571,
+    "total_stars": 1572,
     "total_forks": 119,
-    "total_watchers": 1571,
+    "total_watchers": 1572,
     "total_open_issues": 22
   },
   "repositories": {
@@ -125,7 +125,7 @@
       "watchers": 1,
       "open_issues": 0,
       "description": "Collection of configuration files for use in Kometa, manages metadata, playlists, collections, etc. for a Plex instance",
-      "last_updated": "2026-12-10T05:33:53Z"
+      "last_updated": "2026-12-12T06:36:25Z"
     },
     "chase-roohms/legendkeeper-mcp": {
       "stars": 3,
@@ -288,9 +288,9 @@
       "last_updated": "2026-03-17T22:14:29Z"
     },
     "transmute-app/transmute": {
-      "stars": 1501,
+      "stars": 1502,
       "forks": 113,
-      "watchers": 1501,
+      "watchers": 1502,
       "open_issues": 9,
       "description": "Self hosted file converter and compression tool for images, video, audio, json, excel and more. Supports over 3,000 conversions!",
       "last_updated": "2026-12-12T06:16:41Z"
@@ -313,7 +313,7 @@
     }
   },
   "container_totals": {
-    "total_downloads": 1508891,
+    "total_downloads": 1511265,
     "total_containers": 2
   },
   "containers": {
@@ -326,7 +326,7 @@
       "url": "https://github.com/users/chase-roohms/packages/container/package/legendkeeper-mcp"
     },
     "transmute-app/transmute": {
-      "download_count": 1507800,
+      "download_count": 1510174,
       "description": "Self hosted file converter and compression tool for images, video, audio, json, excel and more. Supports over 3,000 conversions!",
       "last_updated": "2026-12-12T05:10:06Z",
       "version_count": 1354,
