@@ -1,10 +1,10 @@
 {
-  "last_updated": "2026-12-12T00:33:23.683509+00:00",
+  "last_updated": "2026-12-12T06:20:47.479100+00:00",
   "totals": {
-    "total_stars": 1570,
+    "total_stars": 1571,
     "total_forks": 119,
-    "total_watchers": 1570,
-    "total_open_issues": 23
+    "total_watchers": 1571,
+    "total_open_issues": 22
   },
   "repositories": {
     "chase-roohms/awesome-homelab": {
@@ -269,7 +269,7 @@
       "watchers": 0,
       "open_issues": 0,
       "description": "Automated repository storing the current available conversions in Transmute",
-      "last_updated": "2026-08-22T15:04:41Z"
+      "last_updated": "2026-12-12T04:17:50Z"
     },
     "transmute-app/openapi-specifications": {
       "stars": 0,
@@ -277,7 +277,7 @@
       "watchers": 0,
       "open_issues": 0,
       "description": "Automated repository storing the current OpenAPI specs for Transmute",
-      "last_updated": "2026-12-10T05:38:03Z"
+      "last_updated": "2026-12-12T05:04:00Z"
     },
     "transmute-app/samples-examples": {
       "stars": 1,
@@ -288,12 +288,12 @@
       "last_updated": "2026-03-17T22:14:29Z"
     },
     "transmute-app/transmute": {
-      "stars": 1500,
+      "stars": 1501,
       "forks": 113,
-      "watchers": 1500,
-      "open_issues": 10,
+      "watchers": 1501,
+      "open_issues": 9,
       "description": "Self hosted file converter and compression tool for images, video, audio, json, excel and more. Supports over 3,000 conversions!",
-      "last_updated": "2026-12-10T05:42:59Z"
+      "last_updated": "2026-12-12T06:16:41Z"
     },
     "transmute-app/transmute-app.github.io": {
       "stars": 5,
@@ -301,7 +301,7 @@
       "watchers": 5,
       "open_issues": 0,
       "description": "Documentation / promotional website for the Transmute project",
-      "last_updated": "2026-12-11T04:58:09Z"
+      "last_updated": "2026-12-12T05:52:03Z"
     },
     "transmute-app/unraid-template": {
       "stars": 1,
@@ -313,12 +313,12 @@
     }
   },
   "container_totals": {
-    "total_downloads": 1506214,
+    "total_downloads": 1508891,
     "total_containers": 2
   },
   "containers": {
     "chase-roohms/legendkeeper-mcp": {
-      "download_count": 1084,
+      "download_count": 1091,
       "description": "Unofficial MCP server for LegendKeeper. Lets Claude, Copilot, Cursor and other AI assistants read and build your TTRPG worlds: wiki pages as Markdown, infoboxes, map pins, timelines, tags and images. Python, Docker, stdio + HTTP.",
       "last_updated": "2026-10-17T04:06:32Z",
       "version_count": 15,
@@ -326,10 +326,10 @@
       "url": "https://github.com/users/chase-roohms/packages/container/package/legendkeeper-mcp"
     },
     "transmute-app/transmute": {
-      "download_count": 1505130,
+      "download_count": 1507800,
       "description": "Self hosted file converter and compression tool for images, video, audio, json, excel and more. Supports over 3,000 conversions!",
-      "last_updated": "2026-12-10T05:49:57Z",
-      "version_count": 1332,
+      "last_updated": "2026-12-12T05:10:06Z",
+      "version_count": 1354,
       "visibility": "public",
       "url": "https://github.com/orgs/transmute-app/packages/container/package/transmute"
     }
