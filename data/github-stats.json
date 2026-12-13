@@ -1,9 +1,9 @@
 {
-  "last_updated": "2026-12-12T18:14:48.589423+00:00",
+  "last_updated": "2026-12-13T00:37:03.072058+00:00",
   "totals": {
-    "total_stars": 1572,
+    "total_stars": 1575,
     "total_forks": 121,
-    "total_watchers": 1572,
+    "total_watchers": 1575,
     "total_open_issues": 22
   },
   "repositories": {
@@ -296,12 +296,12 @@
       "last_updated": "2026-03-17T22:14:29Z"
     },
     "transmute-app/transmute": {
-      "stars": 1502,
+      "stars": 1505,
       "forks": 115,
-      "watchers": 1502,
+      "watchers": 1505,
       "open_issues": 9,
       "description": "Self hosted file converter and compression tool for images, video, audio, json, excel and more. Supports over 3,000 conversions!",
-      "last_updated": "2026-12-12T17:29:46Z"
+      "last_updated": "2026-12-12T19:19:02Z"
     },
     "transmute-app/transmute-app.github.io": {
       "stars": 5,
@@ -321,7 +321,7 @@
     }
   },
   "container_totals": {
-    "total_downloads": 1513353,
+    "total_downloads": 1516472,
     "total_containers": 2
   },
   "containers": {
@@ -334,10 +334,10 @@
       "url": "https://github.com/users/chase-roohms/packages/container/package/legendkeeper-mcp"
     },
     "transmute-app/transmute": {
-      "download_count": 1512254,
+      "download_count": 1515373,
       "description": "Self hosted file converter and compression tool for images, video, audio, json, excel and more. Supports over 3,000 conversions!",
-      "last_updated": "2026-12-12T17:36:53Z",
-      "version_count": 1360,
+      "last_updated": "2026-12-12T19:26:08Z",
+      "version_count": 1363,
       "visibility": "public",
       "url": "https://github.com/orgs/transmute-app/packages/container/package/transmute"
     }
