@@ -81,5 +81,10 @@
   {
     "date": "2026-07-22",
     "event": "PikaPods newsletter"
+  },
+  {
+    "date": "2026-12-12",
+    "event": "r/SelfHosted post",
+    "link": "https://www.reddit.com/r/selfhosted/comments/1yjepmn/transmute_v240_file_converter_compressor_hardware/"
   }
 ]
