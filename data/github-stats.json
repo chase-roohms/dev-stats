@@ -1,10 +1,10 @@
 {
-  "last_updated": "2026-12-13T18:14:47.913626+00:00",
+  "last_updated": "2026-12-14T00:37:29.813582+00:00",
   "totals": {
-    "total_stars": 1588,
-    "total_forks": 131,
-    "total_watchers": 1588,
-    "total_open_issues": 28
+    "total_stars": 1589,
+    "total_forks": 133,
+    "total_watchers": 1589,
+    "total_open_issues": 25
   },
   "repositories": {
     "chase-roohms/awesome-homelab": {
@@ -285,7 +285,7 @@
       "watchers": 0,
       "open_issues": 0,
       "description": "Automated repository storing the current OpenAPI specs for Transmute",
-      "last_updated": "2026-12-13T17:50:58Z"
+      "last_updated": "2026-12-13T19:20:43Z"
     },
     "transmute-app/samples-examples": {
       "stars": 1,
@@ -296,20 +296,20 @@
       "last_updated": "2026-03-17T22:14:29Z"
     },
     "transmute-app/transmute": {
-      "stars": 1518,
-      "forks": 125,
-      "watchers": 1518,
-      "open_issues": 15,
+      "stars": 1519,
+      "forks": 127,
+      "watchers": 1519,
+      "open_issues": 11,
       "description": "Self hosted file converter and compression tool for images, video, audio, json, excel and more. Supports over 3,000 conversions!",
-      "last_updated": "2026-12-13T17:49:40Z"
+      "last_updated": "2026-12-13T19:19:07Z"
     },
     "transmute-app/transmute-app.github.io": {
       "stars": 5,
       "forks": 5,
       "watchers": 5,
-      "open_issues": 0,
+      "open_issues": 1,
       "description": "Documentation / promotional website for the Transmute project",
-      "last_updated": "2026-12-13T17:57:43Z"
+      "last_updated": "2026-12-13T23:53:53Z"
     },
     "transmute-app/unraid-template": {
       "stars": 1,
@@ -321,12 +321,12 @@
     }
   },
   "container_totals": {
-    "total_downloads": 1524825,
+    "total_downloads": 1527381,
     "total_containers": 2
   },
   "containers": {
     "chase-roohms/legendkeeper-mcp": {
-      "download_count": 1110,
+      "download_count": 1134,
       "description": "Unofficial MCP server for LegendKeeper. Lets Claude, Copilot, Cursor and other AI assistants read and build your TTRPG worlds: wiki pages as Markdown, infoboxes, map pins, timelines, tags and images. Python, Docker, stdio + HTTP.",
       "last_updated": "2026-10-17T04:06:32Z",
       "version_count": 15,
@@ -334,10 +334,10 @@
       "url": "https://github.com/users/chase-roohms/packages/container/package/legendkeeper-mcp"
     },
     "transmute-app/transmute": {
-      "download_count": 1523715,
+      "download_count": 1526247,
       "description": "Self hosted file converter and compression tool for images, video, audio, json, excel and more. Supports over 3,000 conversions!",
-      "last_updated": "2026-12-13T17:52:40Z",
-      "version_count": 1388,
+      "last_updated": "2026-12-13T19:21:23Z",
+      "version_count": 1394,
       "visibility": "public",
       "url": "https://github.com/orgs/transmute-app/packages/container/package/transmute"
     }
