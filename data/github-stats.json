@@ -1,9 +1,9 @@
 {
-  "last_updated": "2026-12-15T00:34:27.892267+00:00",
+  "last_updated": "2026-12-15T06:23:24.769622+00:00",
   "totals": {
-    "total_stars": 1597,
+    "total_stars": 1599,
     "total_forks": 133,
-    "total_watchers": 1597,
+    "total_watchers": 1599,
     "total_open_issues": 19
   },
   "repositories": {
@@ -21,7 +21,7 @@
       "watchers": 0,
       "open_issues": 0,
       "description": "Modular MCP server for Sonarr, Radarr, Seerr, Tautulli, Plex, Bazarr, Prowlarr, qBittorrent and SABnzbd. Read-only by default with reviewed writes.",
-      "last_updated": "2026-12-14T04:27:01Z"
+      "last_updated": "2026-12-15T05:22:10Z"
     },
     "chase-roohms/awesome-homelab": {
       "stars": 0,
@@ -69,7 +69,7 @@
       "watchers": 0,
       "open_issues": 5,
       "description": "Personal portfolio website built using Vite + React 18 + TypeScript",
-      "last_updated": "2026-12-04T03:57:36Z"
+      "last_updated": "2026-12-15T05:49:21Z"
     },
     "chase-roohms/cloudflare-error-worker": {
       "stars": 0,
@@ -149,7 +149,7 @@
       "watchers": 1,
       "open_issues": 0,
       "description": "Collection of configuration files for use in Kometa, manages metadata, playlists, collections, etc. for a Plex instance",
-      "last_updated": "2026-12-14T12:29:51Z"
+      "last_updated": "2026-12-15T04:47:51Z"
     },
     "chase-roohms/legendkeeper-mcp": {
       "stars": 3,
@@ -312,9 +312,9 @@
       "last_updated": "2026-03-17T22:14:29Z"
     },
     "transmute-app/transmute": {
-      "stars": 1527,
+      "stars": 1529,
       "forks": 127,
-      "watchers": 1527,
+      "watchers": 1529,
       "open_issues": 6,
       "description": "Self hosted file converter and compression tool for images, video, audio, json, excel and more. Supports over 3,000 conversions!",
       "last_updated": "2026-12-14T23:24:20Z"
@@ -325,7 +325,7 @@
       "watchers": 5,
       "open_issues": 0,
       "description": "Documentation / promotional website for the Transmute project",
-      "last_updated": "2026-12-14T15:06:52Z"
+      "last_updated": "2026-12-15T06:20:33Z"
     },
     "transmute-app/unraid-template": {
       "stars": 1,
@@ -337,12 +337,12 @@
     }
   },
   "container_totals": {
-    "total_downloads": 1536161,
+    "total_downloads": 1538380,
     "total_containers": 4
   },
   "containers": {
     "chase-roohms/legendkeeper-mcp": {
-      "download_count": 1143,
+      "download_count": 1149,
       "description": "Unofficial MCP server for LegendKeeper. Lets Claude, Copilot, Cursor and other AI assistants read and build your TTRPG worlds: wiki pages as Markdown, infoboxes, map pins, timelines, tags and images. Python, Docker, stdio + HTTP.",
       "last_updated": "2026-10-17T04:06:32Z",
       "version_count": 15,
@@ -358,15 +358,15 @@
       "url": "https://github.com/users/chase-roohms/packages/container/package/ani-mcp"
     },
     "chase-roohms/arrchimedes": {
-      "download_count": 57,
+      "download_count": 64,
       "description": "Modular MCP server for Sonarr, Radarr, Seerr, Tautulli, Plex, Bazarr, Prowlarr, qBittorrent and SABnzbd. Read-only by default with reviewed writes.",
-      "last_updated": "2026-12-14T04:29:27Z",
-      "version_count": 28,
+      "last_updated": "2026-12-15T05:24:35Z",
+      "version_count": 33,
       "visibility": "public",
       "url": "https://github.com/users/chase-roohms/packages/container/package/arrchimedes"
     },
     "transmute-app/transmute": {
-      "download_count": 1534959,
+      "download_count": 1537165,
       "description": "Self hosted file converter and compression tool for images, video, audio, json, excel and more. Supports over 3,000 conversions!",
       "last_updated": "2026-12-14T23:27:35Z",
       "version_count": 1409,
