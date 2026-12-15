@@ -1,53 +1,53 @@
 {
-  "last_updated": "2026-12-15T06:23:14.242855+00:00",
+  "last_updated": "2026-12-15T12:19:18.999648+00:00",
   "property_id": "516541379",
   "blog_path_prefix": "/blog/",
   "totals": {
     "total_blog_posts": 18,
-    "total_page_views": 1748
+    "total_page_views": 2135
   },
   "blog_posts": {
     "/blog/i-gave-ai-control-of-my-house/": {
-      "page_views": 210
+      "page_views": 240
     },
     "/blog/transmute-pikapods/": {
-      "page_views": 188
+      "page_views": 213
     },
     "/blog/script-or-agent/": {
-      "page_views": 166
-    },
-    "/blog/anatomy-of-a-reusable-gha/": {
-      "page_views": 165
+      "page_views": 192
     },
     "/blog/road-to-one-hundred-stars/": {
-      "page_views": 165
+      "page_views": 190
+    },
+    "/blog/anatomy-of-a-reusable-gha/": {
+      "page_views": 189
     },
     "/blog/road-to-five-hundred-stars/": {
-      "page_views": 164
+      "page_views": 188
     },
     "/blog/benefits-of-dockerization/": {
-      "page_views": 137
+      "page_views": 163
     },
     "/blog/building-transmute/": {
-      "page_views": 115
+      "page_views": 140
     },
     "/blog/criteria-for-automation/": {
-      "page_views": 114
+      "page_views": 138
     },
     "/blog/static-site-dynamic-data/": {
-      "page_views": 107
-    },
-    "/blog/ai-adoption-product-problem/": {
-      "page_views": 77
+      "page_views": 131
     },
     "/blog/home-lab-setup/": {
-      "page_views": 72
+      "page_views": 111
+    },
+    "/blog/ai-adoption-product-problem/": {
+      "page_views": 101
     },
     "/blog/amdahls-law-and-the-ten-day-bug-fix/": {
-      "page_views": 37
+      "page_views": 86
     },
     "/blog/communicationg-with-executives/": {
-      "page_views": 24
+      "page_views": 46
     },
     "/blog/home-lab-setup/\"/": {
       "page_views": 4
