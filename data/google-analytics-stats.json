@@ -1,10 +1,10 @@
 {
-  "last_updated": "2026-12-17T00:25:36.358022+00:00",
+  "last_updated": "2026-12-17T06:17:38.774330+00:00",
   "property_id": "516541379",
   "blog_path_prefix": "/blog/",
   "totals": {
     "total_blog_posts": 18,
-    "total_page_views": 2142
+    "total_page_views": 2144
   },
   "blog_posts": {
     "/blog/i-gave-ai-control-of-my-house/": {
@@ -29,7 +29,7 @@
       "page_views": 163
     },
     "/blog/building-transmute/": {
-      "page_views": 140
+      "page_views": 142
     },
     "/blog/criteria-for-automation/": {
       "page_views": 138
