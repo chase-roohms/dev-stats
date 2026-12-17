@@ -1,10 +1,10 @@
 {
-  "last_updated": "2026-12-17T06:17:49.613096+00:00",
+  "last_updated": "2026-12-17T12:13:17.156965+00:00",
   "totals": {
     "total_stars": 1602,
-    "total_forks": 133,
+    "total_forks": 134,
     "total_watchers": 1602,
-    "total_open_issues": 21
+    "total_open_issues": 20
   },
   "repositories": {
     "chase-roohms/ani-mcp": {
@@ -149,7 +149,7 @@
       "watchers": 1,
       "open_issues": 0,
       "description": "Collection of configuration files for use in Kometa, manages metadata, playlists, collections, etc. for a Plex instance",
-      "last_updated": "2026-12-17T00:32:00Z"
+      "last_updated": "2026-12-17T06:36:03Z"
     },
     "chase-roohms/legendkeeper-mcp": {
       "stars": 3,
@@ -301,7 +301,7 @@
       "watchers": 0,
       "open_issues": 0,
       "description": "Automated repository storing the current OpenAPI specs for Transmute",
-      "last_updated": "2026-12-17T05:55:10Z"
+      "last_updated": "2026-12-17T06:40:56Z"
     },
     "transmute-app/samples-examples": {
       "stars": 1,
@@ -313,11 +313,11 @@
     },
     "transmute-app/transmute": {
       "stars": 1532,
-      "forks": 127,
+      "forks": 128,
       "watchers": 1532,
-      "open_issues": 7,
+      "open_issues": 6,
       "description": "Self hosted file converter and compression tool for images, video, audio, json, excel and more. Supports over 3,000 conversions!",
-      "last_updated": "2026-12-17T05:56:57Z"
+      "last_updated": "2026-12-17T06:39:49Z"
     },
     "transmute-app/transmute-app.github.io": {
       "stars": 5,
@@ -337,12 +337,12 @@
     }
   },
   "container_totals": {
-    "total_downloads": 1556441,
+    "total_downloads": 1558608,
     "total_containers": 4
   },
   "containers": {
     "chase-roohms/legendkeeper-mcp": {
-      "download_count": 1185,
+      "download_count": 1193,
       "description": "Unofficial MCP server for LegendKeeper. Lets Claude, Copilot, Cursor and other AI assistants read and build your TTRPG worlds: wiki pages as Markdown, infoboxes, map pins, timelines, tags and images. Python, Docker, stdio + HTTP.",
       "last_updated": "2026-10-17T04:06:32Z",
       "version_count": 15,
@@ -366,10 +366,10 @@
       "url": "https://github.com/users/chase-roohms/packages/container/package/arrchimedes"
     },
     "transmute-app/transmute": {
-      "download_count": 1555190,
+      "download_count": 1557349,
       "description": "Self hosted file converter and compression tool for images, video, audio, json, excel and more. Supports over 3,000 conversions!",
-      "last_updated": "2026-12-17T06:01:09Z",
-      "version_count": 1432,
+      "last_updated": "2026-12-17T06:43:00Z",
+      "version_count": 1443,
       "visibility": "public",
       "url": "https://github.com/orgs/transmute-app/packages/container/package/transmute"
     }
