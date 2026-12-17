@@ -1,10 +1,10 @@
 {
-  "last_updated": "2026-12-17T12:13:17.156965+00:00",
+  "last_updated": "2026-12-17T18:10:36.797694+00:00",
   "totals": {
     "total_stars": 1602,
     "total_forks": 134,
     "total_watchers": 1602,
-    "total_open_issues": 20
+    "total_open_issues": 18
   },
   "repositories": {
     "chase-roohms/ani-mcp": {
@@ -301,7 +301,7 @@
       "watchers": 0,
       "open_issues": 0,
       "description": "Automated repository storing the current OpenAPI specs for Transmute",
-      "last_updated": "2026-12-17T06:40:56Z"
+      "last_updated": "2026-12-17T14:12:51Z"
     },
     "transmute-app/samples-examples": {
       "stars": 1,
@@ -315,9 +315,9 @@
       "stars": 1532,
       "forks": 128,
       "watchers": 1532,
-      "open_issues": 6,
+      "open_issues": 4,
       "description": "Self hosted file converter and compression tool for images, video, audio, json, excel and more. Supports over 3,000 conversions!",
-      "last_updated": "2026-12-17T06:39:49Z"
+      "last_updated": "2026-12-17T14:11:38Z"
     },
     "transmute-app/transmute-app.github.io": {
       "stars": 5,
@@ -337,7 +337,7 @@
     }
   },
   "container_totals": {
-    "total_downloads": 1558608,
+    "total_downloads": 1560710,
     "total_containers": 4
   },
   "containers": {
@@ -366,10 +366,10 @@
       "url": "https://github.com/users/chase-roohms/packages/container/package/arrchimedes"
     },
     "transmute-app/transmute": {
-      "download_count": 1557349,
+      "download_count": 1559451,
       "description": "Self hosted file converter and compression tool for images, video, audio, json, excel and more. Supports over 3,000 conversions!",
-      "last_updated": "2026-12-17T06:43:00Z",
-      "version_count": 1443,
+      "last_updated": "2026-12-17T14:10:33Z",
+      "version_count": 1449,
       "visibility": "public",
       "url": "https://github.com/orgs/transmute-app/packages/container/package/transmute"
     }
