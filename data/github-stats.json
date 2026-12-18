@@ -1,10 +1,10 @@
 {
-  "last_updated": "2026-12-18T00:26:23.225407+00:00",
+  "last_updated": "2026-12-18T06:16:59.813865+00:00",
   "totals": {
     "total_stars": 1602,
-    "total_forks": 134,
+    "total_forks": 135,
     "total_watchers": 1602,
-    "total_open_issues": 18
+    "total_open_issues": 17
   },
   "repositories": {
     "chase-roohms/ani-mcp": {
@@ -149,7 +149,7 @@
       "watchers": 1,
       "open_issues": 0,
       "description": "Collection of configuration files for use in Kometa, manages metadata, playlists, collections, etc. for a Plex instance",
-      "last_updated": "2026-12-17T22:03:38Z"
+      "last_updated": "2026-12-18T02:43:12Z"
     },
     "chase-roohms/legendkeeper-mcp": {
       "stars": 3,
@@ -301,7 +301,7 @@
       "watchers": 0,
       "open_issues": 0,
       "description": "Automated repository storing the current OpenAPI specs for Transmute",
-      "last_updated": "2026-12-17T14:12:51Z"
+      "last_updated": "2026-12-18T03:44:12Z"
     },
     "transmute-app/samples-examples": {
       "stars": 1,
@@ -313,11 +313,11 @@
     },
     "transmute-app/transmute": {
       "stars": 1532,
-      "forks": 128,
+      "forks": 129,
       "watchers": 1532,
-      "open_issues": 4,
+      "open_issues": 3,
       "description": "Self hosted file converter and compression tool for images, video, audio, json, excel and more. Supports over 3,000 conversions!",
-      "last_updated": "2026-12-17T14:11:38Z"
+      "last_updated": "2026-12-18T06:11:55Z"
     },
     "transmute-app/transmute-app.github.io": {
       "stars": 5,
@@ -337,7 +337,7 @@
     }
   },
   "container_totals": {
-    "total_downloads": 1562985,
+    "total_downloads": 1565203,
     "total_containers": 4
   },
   "containers": {
@@ -366,10 +366,10 @@
       "url": "https://github.com/users/chase-roohms/packages/container/package/arrchimedes"
     },
     "transmute-app/transmute": {
-      "download_count": 1561726,
+      "download_count": 1563944,
       "description": "Self hosted file converter and compression tool for images, video, audio, json, excel and more. Supports over 3,000 conversions!",
-      "last_updated": "2026-12-17T14:10:33Z",
-      "version_count": 1449,
+      "last_updated": "2026-12-18T03:44:50Z",
+      "version_count": 1455,
       "visibility": "public",
       "url": "https://github.com/orgs/transmute-app/packages/container/package/transmute"
     }
