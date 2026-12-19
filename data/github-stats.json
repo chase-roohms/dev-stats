@@ -1,10 +1,10 @@
 {
-  "last_updated": "2026-12-18T18:12:53.419858+00:00",
+  "last_updated": "2026-12-19T00:24:55.566384+00:00",
   "totals": {
-    "total_stars": 1601,
+    "total_stars": 1602,
     "total_forks": 135,
-    "total_watchers": 1601,
-    "total_open_issues": 17
+    "total_watchers": 1602,
+    "total_open_issues": 16
   },
   "repositories": {
     "chase-roohms/ani-mcp": {
@@ -69,7 +69,7 @@
       "watchers": 0,
       "open_issues": 5,
       "description": "Personal portfolio website built using Vite + React 18 + TypeScript",
-      "last_updated": "2026-12-15T05:49:21Z"
+      "last_updated": "2026-12-19T00:08:33Z"
     },
     "chase-roohms/cloudflare-error-worker": {
       "stars": 0,
@@ -301,7 +301,15 @@
       "watchers": 0,
       "open_issues": 0,
       "description": "Automated repository storing the current OpenAPI specs for Transmute",
-      "last_updated": "2026-12-18T03:44:12Z"
+      "last_updated": "2026-12-18T23:54:12Z"
+    },
+    "transmute-app/pdf2docx": {
+      "stars": 0,
+      "forks": 0,
+      "watchers": 0,
+      "open_issues": 0,
+      "description": "Convert PDF files to editable Word documents with Python. A community fork of ArtifexSoftware/pdf2docx maintained by Transmute.",
+      "last_updated": "2026-12-18T23:47:12Z"
     },
     "transmute-app/samples-examples": {
       "stars": 1,
@@ -312,12 +320,12 @@
       "last_updated": "2026-03-17T22:14:29Z"
     },
     "transmute-app/transmute": {
-      "stars": 1531,
+      "stars": 1532,
       "forks": 129,
-      "watchers": 1531,
-      "open_issues": 3,
+      "watchers": 1532,
+      "open_issues": 2,
       "description": "Self hosted file converter and compression tool for images, video, audio, json, excel and more. Supports over 3,000 conversions!",
-      "last_updated": "2026-12-18T12:52:12Z"
+      "last_updated": "2026-12-18T23:52:48Z"
     },
     "transmute-app/transmute-app.github.io": {
       "stars": 5,
@@ -337,12 +345,12 @@
     }
   },
   "container_totals": {
-    "total_downloads": 1569417,
+    "total_downloads": 1571645,
     "total_containers": 4
   },
   "containers": {
     "chase-roohms/legendkeeper-mcp": {
-      "download_count": 1200,
+      "download_count": 1218,
       "description": "Unofficial MCP server for LegendKeeper. Lets Claude, Copilot, Cursor and other AI assistants read and build your TTRPG worlds: wiki pages as Markdown, infoboxes, map pins, timelines, tags and images. Python, Docker, stdio + HTTP.",
       "last_updated": "2026-10-17T04:06:32Z",
       "version_count": 15,
@@ -366,10 +374,10 @@
       "url": "https://github.com/users/chase-roohms/packages/container/package/arrchimedes"
     },
     "transmute-app/transmute": {
-      "download_count": 1568151,
+      "download_count": 1570361,
       "description": "Self hosted file converter and compression tool for images, video, audio, json, excel and more. Supports over 3,000 conversions!",
-      "last_updated": "2026-12-18T12:32:36Z",
-      "version_count": 1458,
+      "last_updated": "2026-12-18T23:59:17Z",
+      "version_count": 1464,
       "visibility": "public",
       "url": "https://github.com/orgs/transmute-app/packages/container/package/transmute"
     }
