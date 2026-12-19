@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-19T12:13:20.654713+00:00",
+  "last_updated": "2026-12-19T18:10:34.145341+00:00",
   "totals": {
     "total_stars": 1602,
     "total_forks": 135,
@@ -293,7 +293,7 @@
       "watchers": 0,
       "open_issues": 0,
       "description": "Automated repository storing the current available conversions in Transmute",
-      "last_updated": "2026-12-19T05:27:56Z"
+      "last_updated": "2026-12-19T15:52:46Z"
     },
     "transmute-app/openapi-specifications": {
       "stars": 0,
@@ -301,7 +301,7 @@
       "watchers": 0,
       "open_issues": 0,
       "description": "Automated repository storing the current OpenAPI specs for Transmute",
-      "last_updated": "2026-12-19T04:53:39Z"
+      "last_updated": "2026-12-19T16:03:39Z"
     },
     "transmute-app/pdf2docx": {
       "stars": 0,
@@ -325,7 +325,7 @@
       "watchers": 1532,
       "open_issues": 2,
       "description": "Self hosted file converter and compression tool for images, video, audio, json, excel and more. Supports over 3,000 conversions!",
-      "last_updated": "2026-12-19T05:26:29Z"
+      "last_updated": "2026-12-19T16:02:18Z"
     },
     "transmute-app/transmute-app.github.io": {
       "stars": 5,
@@ -345,7 +345,7 @@
     }
   },
   "container_totals": {
-    "total_downloads": 1578169,
+    "total_downloads": 1580802,
     "total_containers": 4
   },
   "containers": {
@@ -366,7 +366,7 @@
       "url": "https://github.com/users/chase-roohms/packages/container/package/ani-mcp"
     },
     "chase-roohms/arrchimedes": {
-      "download_count": 83,
+      "download_count": 85,
       "description": "Modular MCP server for Sonarr, Radarr, Seerr, Tautulli, Plex, Bazarr, Prowlarr, qBittorrent and SABnzbd. Read-only by default with reviewed writes.",
       "last_updated": "2026-12-15T05:24:35Z",
       "version_count": 33,
@@ -374,10 +374,10 @@
       "url": "https://github.com/users/chase-roohms/packages/container/package/arrchimedes"
     },
     "transmute-app/transmute": {
-      "download_count": 1576861,
+      "download_count": 1579492,
       "description": "Self hosted file converter and compression tool for images, video, audio, json, excel and more. Supports over 3,000 conversions!",
-      "last_updated": "2026-12-19T05:35:27Z",
-      "version_count": 1485,
+      "last_updated": "2026-12-19T16:09:19Z",
+      "version_count": 1494,
       "visibility": "public",
       "url": "https://github.com/orgs/transmute-app/packages/container/package/transmute"
     }
