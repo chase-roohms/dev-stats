@@ -1,10 +1,10 @@
 {
-  "last_updated": "2026-12-20T18:12:54.717441+00:00",
+  "last_updated": "2026-12-21T00:32:53.366466+00:00",
   "totals": {
     "total_stars": 1601,
     "total_forks": 134,
     "total_watchers": 1601,
-    "total_open_issues": 17
+    "total_open_issues": 18
   },
   "repositories": {
     "chase-roohms/ani-mcp": {
@@ -309,7 +309,7 @@
       "watchers": 0,
       "open_issues": 0,
       "description": "Convert PDF files to editable Word documents with Python. A community fork of ArtifexSoftware/pdf2docx maintained by Transmute.",
-      "last_updated": "2026-12-20T17:09:21Z"
+      "last_updated": "2026-12-20T22:05:08Z"
     },
     "transmute-app/samples-examples": {
       "stars": 1,
@@ -323,9 +323,9 @@
       "stars": 1531,
       "forks": 128,
       "watchers": 1531,
-      "open_issues": 3,
+      "open_issues": 4,
       "description": "Self hosted file converter and compression tool for images, video, audio, json, excel and more. Supports over 3,000 conversions!",
-      "last_updated": "2026-12-20T16:45:14Z"
+      "last_updated": "2026-12-21T00:31:57Z"
     },
     "transmute-app/transmute-app.github.io": {
       "stars": 5,
@@ -345,7 +345,7 @@
     }
   },
   "container_totals": {
-    "total_downloads": 1590833,
+    "total_downloads": 1593480,
     "total_containers": 4
   },
   "containers": {
@@ -358,7 +358,7 @@
       "url": "https://github.com/users/chase-roohms/packages/container/package/legendkeeper-mcp"
     },
     "chase-roohms/ani-mcp": {
-      "download_count": 2,
+      "download_count": 5,
       "description": "MCP server for AniList with taste-aware recommendations, watch analytics, social tools, and full list management.",
       "last_updated": "2026-12-14T02:20:20Z",
       "version_count": 3,
@@ -374,7 +374,7 @@
       "url": "https://github.com/users/chase-roohms/packages/container/package/arrchimedes"
     },
     "transmute-app/transmute": {
-      "download_count": 1589504,
+      "download_count": 1592148,
       "description": "Self hosted file converter and compression tool for images, video, audio, json, excel and more. Supports over 3,000 conversions!",
       "last_updated": "2026-12-20T16:53:34Z",
       "version_count": 1506,
