@@ -1,9 +1,9 @@
 {
-  "last_updated": "2026-12-22T12:14:18.132857+00:00",
+  "last_updated": "2026-12-22T18:12:03.906533+00:00",
   "totals": {
-    "total_stars": 1603,
+    "total_stars": 1604,
     "total_forks": 133,
-    "total_watchers": 1603,
+    "total_watchers": 1604,
     "total_open_issues": 22
   },
   "repositories": {
@@ -320,9 +320,9 @@
       "last_updated": "2026-03-17T22:14:29Z"
     },
     "transmute-app/transmute": {
-      "stars": 1533,
+      "stars": 1534,
       "forks": 127,
-      "watchers": 1533,
+      "watchers": 1534,
       "open_issues": 5,
       "description": "Self hosted file converter and compression tool for images, video, audio, json, excel and more. Supports over 3,000 conversions!",
       "last_updated": "2026-12-22T06:26:00Z"
@@ -345,7 +345,7 @@
     }
   },
   "container_totals": {
-    "total_downloads": 1606631,
+    "total_downloads": 1608641,
     "total_containers": 4
   },
   "containers": {
@@ -374,7 +374,7 @@
       "url": "https://github.com/users/chase-roohms/packages/container/package/arrchimedes"
     },
     "transmute-app/transmute": {
-      "download_count": 1605274,
+      "download_count": 1607284,
       "description": "Self hosted file converter and compression tool for images, video, audio, json, excel and more. Supports over 3,000 conversions!",
       "last_updated": "2026-12-21T22:26:13Z",
       "version_count": 1524,
