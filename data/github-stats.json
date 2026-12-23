@@ -1,9 +1,9 @@
 {
-  "last_updated": "2026-12-22T18:12:03.906533+00:00",
+  "last_updated": "2026-12-23T00:26:03.985870+00:00",
   "totals": {
-    "total_stars": 1604,
+    "total_stars": 1605,
     "total_forks": 133,
-    "total_watchers": 1604,
+    "total_watchers": 1605,
     "total_open_issues": 22
   },
   "repositories": {
@@ -320,9 +320,9 @@
       "last_updated": "2026-03-17T22:14:29Z"
     },
     "transmute-app/transmute": {
-      "stars": 1534,
+      "stars": 1535,
       "forks": 127,
-      "watchers": 1534,
+      "watchers": 1535,
       "open_issues": 5,
       "description": "Self hosted file converter and compression tool for images, video, audio, json, excel and more. Supports over 3,000 conversions!",
       "last_updated": "2026-12-22T06:26:00Z"
@@ -345,7 +345,7 @@
     }
   },
   "container_totals": {
-    "total_downloads": 1608641,
+    "total_downloads": 1610727,
     "total_containers": 4
   },
   "containers": {
@@ -366,7 +366,7 @@
       "url": "https://github.com/users/chase-roohms/packages/container/package/ani-mcp"
     },
     "chase-roohms/arrchimedes": {
-      "download_count": 85,
+      "download_count": 87,
       "description": "Modular MCP server for Sonarr, Radarr, Seerr, Tautulli, Plex, Bazarr, Prowlarr, qBittorrent and SABnzbd. Read-only by default with reviewed writes.",
       "last_updated": "2026-12-15T05:24:35Z",
       "version_count": 33,
@@ -374,7 +374,7 @@
       "url": "https://github.com/users/chase-roohms/packages/container/package/arrchimedes"
     },
     "transmute-app/transmute": {
-      "download_count": 1607284,
+      "download_count": 1609368,
       "description": "Self hosted file converter and compression tool for images, video, audio, json, excel and more. Supports over 3,000 conversions!",
       "last_updated": "2026-12-21T22:26:13Z",
       "version_count": 1524,

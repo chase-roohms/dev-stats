@@ -1,10 +1,10 @@
 {
-  "last_updated": "2026-12-21T06:24:05.224880+00:00",
+  "last_updated": "2026-12-23T00:25:52.469735+00:00",
   "property_id": "516541379",
   "blog_path_prefix": "/blog/",
   "totals": {
     "total_blog_posts": 18,
-    "total_page_views": 2167
+    "total_page_views": 2168
   },
   "blog_posts": {
     "/blog/i-gave-ai-control-of-my-house/": {
@@ -23,7 +23,7 @@
       "page_views": 189
     },
     "/blog/road-to-five-hundred-stars/": {
-      "page_views": 188
+      "page_views": 189
     },
     "/blog/benefits-of-dockerization/": {
       "page_views": 167
