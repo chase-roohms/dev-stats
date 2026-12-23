@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-23T06:17:59.037457+00:00",
+  "last_updated": "2026-12-23T12:14:39.165232+00:00",
   "totals": {
     "total_stars": 1605,
-    "total_forks": 133,
+    "total_forks": 132,
     "total_watchers": 1605,
     "total_open_issues": 18
   },
@@ -149,7 +149,7 @@
       "watchers": 1,
       "open_issues": 0,
       "description": "Collection of configuration files for use in Kometa, manages metadata, playlists, collections, etc. for a Plex instance",
-      "last_updated": "2026-12-23T05:50:28Z"
+      "last_updated": "2026-12-23T08:35:41Z"
     },
     "chase-roohms/legendkeeper-mcp": {
       "stars": 3,
@@ -321,7 +321,7 @@
     },
     "transmute-app/transmute": {
       "stars": 1535,
-      "forks": 127,
+      "forks": 126,
       "watchers": 1535,
       "open_issues": 2,
       "description": "Self hosted file converter and compression tool for images, video, audio, json, excel and more. Supports over 3,000 conversions!",
@@ -345,12 +345,12 @@
     }
   },
   "container_totals": {
-    "total_downloads": 1612895,
+    "total_downloads": 1615176,
     "total_containers": 4
   },
   "containers": {
     "chase-roohms/legendkeeper-mcp": {
-      "download_count": 1267,
+      "download_count": 1280,
       "description": "Unofficial MCP server for LegendKeeper. Lets Claude, Copilot, Cursor and other AI assistants read and build your TTRPG worlds: wiki pages as Markdown, infoboxes, map pins, timelines, tags and images. Python, Docker, stdio + HTTP.",
       "last_updated": "2026-10-17T04:06:32Z",
       "version_count": 15,
@@ -374,7 +374,7 @@
       "url": "https://github.com/users/chase-roohms/packages/container/package/arrchimedes"
     },
     "transmute-app/transmute": {
-      "download_count": 1611536,
+      "download_count": 1613804,
       "description": "Self hosted file converter and compression tool for images, video, audio, json, excel and more. Supports over 3,000 conversions!",
       "last_updated": "2026-12-23T05:50:57Z",
       "version_count": 1527,
