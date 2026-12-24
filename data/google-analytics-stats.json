@@ -1,10 +1,10 @@
 {
-  "last_updated": "2026-12-24T00:26:34.714457+00:00",
+  "last_updated": "2026-12-24T06:17:35.604200+00:00",
   "property_id": "516541379",
   "blog_path_prefix": "/blog/",
   "totals": {
     "total_blog_posts": 18,
-    "total_page_views": 2172
+    "total_page_views": 2174
   },
   "blog_posts": {
     "/blog/i-gave-ai-control-of-my-house/": {
@@ -13,11 +13,11 @@
     "/blog/transmute-pikapods/": {
       "page_views": 213
     },
-    "/blog/script-or-agent/": {
+    "/blog/road-to-one-hundred-stars/": {
       "page_views": 194
     },
-    "/blog/road-to-one-hundred-stars/": {
-      "page_views": 192
+    "/blog/script-or-agent/": {
+      "page_views": 194
     },
     "/blog/anatomy-of-a-reusable-gha/": {
       "page_views": 189
