@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-25T00:26:29.991836+00:00",
+  "last_updated": "2026-12-25T06:17:57.656930+00:00",
   "totals": {
     "total_stars": 1607,
     "total_forks": 132,
@@ -149,7 +149,7 @@
       "watchers": 1,
       "open_issues": 0,
       "description": "Collection of configuration files for use in Kometa, manages metadata, playlists, collections, etc. for a Plex instance",
-      "last_updated": "2026-12-23T17:06:58Z"
+      "last_updated": "2026-12-25T06:15:47Z"
     },
     "chase-roohms/legendkeeper-mcp": {
       "stars": 3,
@@ -325,7 +325,7 @@
       "watchers": 1537,
       "open_issues": 2,
       "description": "Self hosted file converter and compression tool for images, video, audio, json, excel and more. Supports over 3,000 conversions!",
-      "last_updated": "2026-12-24T14:39:36Z"
+      "last_updated": "2026-12-25T06:16:48Z"
     },
     "transmute-app/transmute-app.github.io": {
       "stars": 5,
@@ -345,12 +345,12 @@
     }
   },
   "container_totals": {
-    "total_downloads": 1630116,
+    "total_downloads": 1633922,
     "total_containers": 4
   },
   "containers": {
     "chase-roohms/legendkeeper-mcp": {
-      "download_count": 1305,
+      "download_count": 1318,
       "description": "Unofficial MCP server for LegendKeeper. Lets Claude, Copilot, Cursor and other AI assistants read and build your TTRPG worlds: wiki pages as Markdown, infoboxes, map pins, timelines, tags and images. Python, Docker, stdio + HTTP.",
       "last_updated": "2026-10-17T04:06:32Z",
       "version_count": 15,
@@ -374,7 +374,7 @@
       "url": "https://github.com/users/chase-roohms/packages/container/package/arrchimedes"
     },
     "transmute-app/transmute": {
-      "download_count": 1628717,
+      "download_count": 1632510,
       "description": "Self hosted file converter and compression tool for images, video, audio, json, excel and more. Supports over 3,000 conversions!",
       "last_updated": "2026-12-24T14:47:31Z",
       "version_count": 1530,
