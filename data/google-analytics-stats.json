@@ -1,10 +1,10 @@
 {
-  "last_updated": "2026-12-25T00:26:19.550155+00:00",
+  "last_updated": "2026-12-26T06:16:03.285230+00:00",
   "property_id": "516541379",
   "blog_path_prefix": "/blog/",
   "totals": {
     "total_blog_posts": 18,
-    "total_page_views": 2176
+    "total_page_views": 2178
   },
   "blog_posts": {
     "/blog/i-gave-ai-control-of-my-house/": {
@@ -41,7 +41,7 @@
       "page_views": 114
     },
     "/blog/ai-adoption-product-problem/": {
-      "page_views": 103
+      "page_views": 105
     },
     "/blog/amdahls-law-and-the-ten-day-bug-fix/": {
       "page_views": 94
