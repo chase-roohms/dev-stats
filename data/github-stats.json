@@ -1,9 +1,9 @@
 {
-  "last_updated": "2026-12-26T18:11:17.424592+00:00",
+  "last_updated": "2026-12-27T00:29:13.360878+00:00",
   "totals": {
-    "total_stars": 1609,
+    "total_stars": 1614,
     "total_forks": 132,
-    "total_watchers": 1609,
+    "total_watchers": 1614,
     "total_open_issues": 21
   },
   "repositories": {
@@ -320,9 +320,9 @@
       "last_updated": "2026-03-17T22:14:29Z"
     },
     "transmute-app/transmute": {
-      "stars": 1539,
+      "stars": 1544,
       "forks": 126,
-      "watchers": 1539,
+      "watchers": 1544,
       "open_issues": 5,
       "description": "Self hosted file converter and compression tool for images, video, audio, json, excel and more. Supports over 3,000 conversions!",
       "last_updated": "2026-12-26T06:17:18Z"
@@ -345,12 +345,12 @@
     }
   },
   "container_totals": {
-    "total_downloads": 1656333,
+    "total_downloads": 1660164,
     "total_containers": 4
   },
   "containers": {
     "chase-roohms/legendkeeper-mcp": {
-      "download_count": 1352,
+      "download_count": 1354,
       "description": "Unofficial MCP server for LegendKeeper. Lets Claude, Copilot, Cursor and other AI assistants read and build your TTRPG worlds: wiki pages as Markdown, infoboxes, map pins, timelines, tags and images. Python, Docker, stdio + HTTP.",
       "last_updated": "2026-10-17T04:06:32Z",
       "version_count": 15,
@@ -374,7 +374,7 @@
       "url": "https://github.com/users/chase-roohms/packages/container/package/arrchimedes"
     },
     "transmute-app/transmute": {
-      "download_count": 1654887,
+      "download_count": 1658716,
       "description": "Self hosted file converter and compression tool for images, video, audio, json, excel and more. Supports over 3,000 conversions!",
       "last_updated": "2026-12-25T06:24:00Z",
       "version_count": 1533,
