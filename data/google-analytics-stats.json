@@ -1,10 +1,10 @@
 {
-  "last_updated": "2026-12-29T00:30:31.526931+00:00",
+  "last_updated": "2026-12-29T18:12:57.234122+00:00",
   "property_id": "516541379",
   "blog_path_prefix": "/blog/",
   "totals": {
     "total_blog_posts": 18,
-    "total_page_views": 2180
+    "total_page_views": 2182
   },
   "blog_posts": {
     "/blog/i-gave-ai-control-of-my-house/": {
@@ -14,7 +14,7 @@
       "page_views": 213
     },
     "/blog/script-or-agent/": {
-      "page_views": 196
+      "page_views": 198
     },
     "/blog/road-to-one-hundred-stars/": {
       "page_views": 194
