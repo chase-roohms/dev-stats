@@ -1,10 +1,10 @@
 {
-  "last_updated": "2026-12-31T12:14:37.707427+00:00",
+  "last_updated": "2026-12-31T18:11:52.200274+00:00",
   "totals": {
     "total_stars": 1634,
     "total_forks": 133,
     "total_watchers": 1634,
-    "total_open_issues": 26
+    "total_open_issues": 27
   },
   "repositories": {
     "chase-roohms/ani-mcp": {
@@ -323,7 +323,7 @@
       "stars": 1564,
       "forks": 127,
       "watchers": 1564,
-      "open_issues": 8,
+      "open_issues": 9,
       "description": "Self hosted file converter and compression tool for images, video, audio, json, excel and more. Supports over 3,000 conversions!",
       "last_updated": "2026-12-31T06:34:51Z"
     },
@@ -345,12 +345,12 @@
     }
   },
   "container_totals": {
-    "total_downloads": 1724202,
+    "total_downloads": 1727557,
     "total_containers": 4
   },
   "containers": {
     "chase-roohms/legendkeeper-mcp": {
-      "download_count": 1483,
+      "download_count": 1485,
       "description": "Unofficial MCP server for LegendKeeper. Lets Claude, Copilot, Cursor and other AI assistants read and build your TTRPG worlds: wiki pages as Markdown, infoboxes, map pins, timelines, tags and images. Python, Docker, stdio + HTTP.",
       "last_updated": "2026-10-17T04:06:32Z",
       "version_count": 15,
@@ -366,7 +366,7 @@
       "url": "https://github.com/users/chase-roohms/packages/container/package/ani-mcp"
     },
     "chase-roohms/arrchimedes": {
-      "download_count": 96,
+      "download_count": 99,
       "description": "Modular MCP server for Sonarr, Radarr, Seerr, Tautulli, Plex, Bazarr, Prowlarr, qBittorrent and SABnzbd. Read-only by default with reviewed writes.",
       "last_updated": "2026-12-15T05:24:35Z",
       "version_count": 33,
@@ -374,7 +374,7 @@
       "url": "https://github.com/users/chase-roohms/packages/container/package/arrchimedes"
     },
     "transmute-app/transmute": {
-      "download_count": 1722610,
+      "download_count": 1725960,
       "description": "Self hosted file converter and compression tool for images, video, audio, json, excel and more. Supports over 3,000 conversions!",
       "last_updated": "2026-12-29T06:06:14Z",
       "version_count": 1539,
