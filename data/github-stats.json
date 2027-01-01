@@ -1,10 +1,10 @@
 {
-  "last_updated": "2027-01-01T12:14:47.295184+00:00",
+  "last_updated": "2027-01-01T18:11:50.890198+00:00",
   "totals": {
     "total_stars": 1635,
     "total_forks": 134,
     "total_watchers": 1635,
-    "total_open_issues": 27
+    "total_open_issues": 20
   },
   "repositories": {
     "chase-roohms/ani-mcp": {
@@ -149,7 +149,7 @@
       "watchers": 1,
       "open_issues": 0,
       "description": "Collection of configuration files for use in Kometa, manages metadata, playlists, collections, etc. for a Plex instance",
-      "last_updated": "2027-01-01T03:20:38Z"
+      "last_updated": "2027-01-01T16:48:03Z"
     },
     "chase-roohms/legendkeeper-mcp": {
       "stars": 3,
@@ -301,7 +301,7 @@
       "watchers": 0,
       "open_issues": 0,
       "description": "Automated repository storing the current OpenAPI specs for Transmute",
-      "last_updated": "2026-12-29T05:54:29Z"
+      "last_updated": "2027-01-01T17:13:49Z"
     },
     "transmute-app/pdf2docx": {
       "stars": 0,
@@ -323,9 +323,9 @@
       "stars": 1565,
       "forks": 127,
       "watchers": 1565,
-      "open_issues": 9,
+      "open_issues": 2,
       "description": "Self hosted file converter and compression tool for images, video, audio, json, excel and more. Supports over 3,000 conversions!",
-      "last_updated": "2027-01-01T06:39:17Z"
+      "last_updated": "2027-01-01T17:12:14Z"
     },
     "transmute-app/transmute-app.github.io": {
       "stars": 5,
@@ -345,12 +345,12 @@
     }
   },
   "container_totals": {
-    "total_downloads": 1737691,
+    "total_downloads": 1739694,
     "total_containers": 4
   },
   "containers": {
     "chase-roohms/legendkeeper-mcp": {
-      "download_count": 1502,
+      "download_count": 1506,
       "description": "Unofficial MCP server for LegendKeeper. Lets Claude, Copilot, Cursor and other AI assistants read and build your TTRPG worlds: wiki pages as Markdown, infoboxes, map pins, timelines, tags and images. Python, Docker, stdio + HTTP.",
       "last_updated": "2026-10-17T04:06:32Z",
       "version_count": 15,
@@ -374,10 +374,10 @@
       "url": "https://github.com/users/chase-roohms/packages/container/package/arrchimedes"
     },
     "transmute-app/transmute": {
-      "download_count": 1736077,
+      "download_count": 1738076,
       "description": "Self hosted file converter and compression tool for images, video, audio, json, excel and more. Supports over 3,000 conversions!",
-      "last_updated": "2026-12-29T06:06:14Z",
-      "version_count": 1539,
+      "last_updated": "2027-01-01T17:20:55Z",
+      "version_count": 1548,
       "visibility": "public",
       "url": "https://github.com/orgs/transmute-app/packages/container/package/transmute"
     }
