@@ -1,14 +1,14 @@
 {
-  "last_updated": "2026-12-31T18:11:41.847308+00:00",
+  "last_updated": "2027-01-02T06:15:25.078581+00:00",
   "property_id": "516541379",
   "blog_path_prefix": "/blog/",
   "totals": {
     "total_blog_posts": 18,
-    "total_page_views": 2184
+    "total_page_views": 2186
   },
   "blog_posts": {
     "/blog/i-gave-ai-control-of-my-house/": {
-      "page_views": 246
+      "page_views": 248
     },
     "/blog/transmute-pikapods/": {
       "page_views": 213
